@@ -24,7 +24,7 @@ print(id(d))
 
 # Output:-
 # for a and b both are same int so id also same and c & d is list to store different
-140711797560880
-140711797560880
-2476915227840
-2476917949440
+# 140711797560880
+# 140711797560880
+# 2476915227840
+# 2476917949440
