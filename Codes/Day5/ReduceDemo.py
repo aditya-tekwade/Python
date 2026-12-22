@@ -16,7 +16,7 @@ def main():
 
     Fdata = list(filter(checkeven , Data))
     Mdata = list(map(Increment,Fdata))
-    Rdata = list(reduce(Addtion,Mdata))
+    Rdata = reduce(Addtion,Mdata)
 
 
     print("Data After Filter:-", Fdata)
